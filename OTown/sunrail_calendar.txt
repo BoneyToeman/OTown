@@ -1,0 +1,2 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+Weekday_Dec25change,1,1,1,1,1,0,0,20251201,20261231
